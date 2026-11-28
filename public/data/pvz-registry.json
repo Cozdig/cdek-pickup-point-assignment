@@ -1,0 +1,104 @@
+{
+  "verifiedAt": "2026-11-28",
+  "source": "https://www.cdek.ru/ru/offices/",
+  "points": [
+    {
+      "code": "MSK2692",
+      "city": "Москва",
+      "address": "пер. Большой Афанасьевский, 22",
+      "availableForPickup": true,
+      "weightLimit": "до 35 кг"
+    },
+    {
+      "code": "MSK537",
+      "city": "Москва",
+      "address": "2-й Хвостов переулок, 12",
+      "availableForPickup": true,
+      "weightLimit": "до 60 кг"
+    },
+    {
+      "code": "MSK2629",
+      "city": "Москва",
+      "address": "ул. Большая Полянка, 28к1",
+      "availableForPickup": true,
+      "weightLimit": "до 15 кг"
+    },
+    {
+      "code": "MSK2654",
+      "city": "Москва",
+      "address": "пер. 1-й Монетчиковский, 8",
+      "availableForPickup": true,
+      "weightLimit": "до 50 кг"
+    },
+    {
+      "code": "MSK294",
+      "city": "Москва",
+      "address": "ул. Пятницкая, 17/4с3",
+      "availableForPickup": true,
+      "weightLimit": "до 50 кг"
+    },
+    {
+      "code": "MSK524",
+      "city": "Москва",
+      "address": "ул. Большая Татарская, 35 стр. 3",
+      "availableForPickup": true,
+      "weightLimit": "до 35 кг"
+    },
+    {
+      "code": "MSK1788",
+      "city": "Москва",
+      "address": "ул. Шаболовка, 24",
+      "availableForPickup": true,
+      "weightLimit": "до 100 кг"
+    },
+    {
+      "code": "MSK2626",
+      "city": "Москва",
+      "address": "ул. Шаболовка, 29к2",
+      "availableForPickup": false,
+      "weightLimit": "до 15 кг"
+    },
+    {
+      "code": "SPB289",
+      "city": "Санкт-Петербург",
+      "address": "пр-т Литейный, 15 лит. А, 11-Н",
+      "availableForPickup": true,
+      "weightLimit": "до 100 кг"
+    },
+    {
+      "code": "SPB110",
+      "city": "Санкт-Петербург",
+      "address": "пер. Апраксин, 15",
+      "availableForPickup": true,
+      "weightLimit": "до 35 кг"
+    },
+    {
+      "code": "SPB260",
+      "city": "Санкт-Петербург",
+      "address": "пр. Московский, 7, стр.А",
+      "availableForPickup": true,
+      "weightLimit": "до 50 кг"
+    },
+    {
+      "code": "SPB169",
+      "city": "Санкт-Петербург",
+      "address": "ул. Разъезжая, 2",
+      "availableForPickup": true,
+      "weightLimit": "до 35 кг"
+    },
+    {
+      "code": "SPB505",
+      "city": "Санкт-Петербург",
+      "address": "ул. Марата, 8",
+      "availableForPickup": true,
+      "weightLimit": "до 40 кг"
+    },
+    {
+      "code": "SPB1279",
+      "city": "Санкт-Петербург",
+      "address": "ул. Пестеля, 13-15",
+      "availableForPickup": false,
+      "weightLimit": "до 19 кг"
+    }
+  ]
+}
